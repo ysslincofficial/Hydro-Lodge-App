@@ -1,5 +1,3 @@
-# HydroLodge-Companion-App
-
 **Packages Need to Run Code:**
 * Expo SDK 54
 * npm 11.9.0
