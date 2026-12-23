@@ -1,61 +1,44 @@
-## About the Project
-The Hydro Lodge Companion App is a mobile application developed to support the Hydro Lodge indoor food-growing system. It brings together plant monitoring, growing resources, educational content, and community events in one accessible interface. The application is designed to provide users with a way to interact with their growing system, follow plant conditions, access information about growing and food, and engage with related activities. It is also being developed with the intention of integrating data from the Hydro Lodge sensor system, connecting the application's user interface with ongoing sensor research and development.
+# Hydro Lodge
 
-## The Technology
-The application is built using React Native and Expo, allowing it to run as a cross-platform mobile application. Its architecture uses Expo Router for screen navigation and Axios for API communication. The application is developed in JavaScript and TypeScript, with a modular screen structure that separates the main application areas and their supporting components. This provides a foundation for further development, including additional application features, backend services, and integration with external data sources.
+**A YSSL Inc. community-development project exploring accessible indoor food growing, education, and sensor research.**
 
-## How It Works
-The application is organized around four main areas:
-1. **Plant Monitoring:** Provides an interface for managing growing units, organizing plants, and viewing sensor information. The monitoring interface is designed to accommodate data from the Hydro Lodge sensor system as integration develops.
-2. **Articles:** Provides a structure for accessing growing information, plant care resources, cultural food content, dietitian support, meal planning, and cooking-related resources.
-3. **Kidz Corner:** An area planned for educational and interactive content for younger users.
-4. **Events:** Provides an area for displaying Hydro Lodge activities, workshops, and related events.
+YSSL Inc. is a generative development company. We create products, community-development resources, and policy ideas intended to measurably improve the lives of the people and organizations that use them. Hydro Lodge is one way we explore practical tools and learning opportunities around food, technology, and community participation.
 
-The application also includes account-related screens for user registration, login, and account management.
+## Project overview
 
-## Technical Implementation
-**Application development**
-* React Native mobile application
-* Expo SDK 54
-* Expo Router for application navigation
-* JavaScript and TypeScript
-* Axios for API requests and communication
-* Modular screen and component structure
+Hydro Lodge brings together an indoor-growing companion app, educational resources, community activities, and experimental sensing. The aim is to develop useful resources that can support learning and local food-growing efforts. The project is in research and development; the app, server, website, and sensor work are separate components and are not yet a single fully integrated deployed system.
 
-**Application services and data**
-The application includes API communication for retrieving user-associated growing units and is structured to support the exchange of information between the mobile interface and supporting services. The plant monitoring interface includes sensor-data displays and plant-management components. Its current demonstration data provides a basis for developing and testing the monitoring experience as the sensor and application systems move toward integration.
+### What exists today
 
-## Repository Structure
-The main application is contained in the `HydrolodgeCompanionApp/` directory.
-| Directory or file | Purpose |
-| --- | --- |
-| `src/app/screens/` | Main application screens and user-facing features |
-| `src/app/screens/plant-monitoring/` | Growing-unit, plant, and sensor-monitoring interfaces |
-| `src/app/screens/articles/` | Article categories and content screens |
-| `src/app/screens/account/` | Registration, login, and account-management screens |
-| `src/app/screens/events.jsx` | Events interface |
-| `src/app/screens/kidz-corner.jsx` | Kidz Corner interface |
-| `src/app/` | Application navigation and supporting screen components |
-| `package.json` | Application dependencies and development scripts |
-| `.nvmrc` | Node.js version configuration |
+- **Companion app:** a React Native and Expo application with screens for accounts, growing units and plants, plant monitoring, articles, and events. It can be launched as a local browser preview (see below); some monitoring views use demonstration data.
+- **Sensor research:** a separate Electrical Impedance Tomography (EIT) research project with measurement-acquisition code, experimental scan data, and conductivity reconstruction outputs. These outputs are not proof that individual roots are resolved; reliability and interpretation remain subjects of validation.
+- **Supporting infrastructure:** separate server, WordPress, database, and coordination repositories support the wider project. Their current integration and deployment status varies.
 
-## Project Focus
-This app is part of a broader effort to develop an accessible, connected indoor food-growing system. An important area of development is the integration of the application with the Hydro Lodge sensor project, which investigates Electrical Impedance Tomography (EIT) for studying conditions beneath the soil surface and changes associated with plant root development. The sensor system and mobile application are separate development projects with complementary roles. The sensor project focuses on measurement, data acquisition, and reconstruction. The companion application provides the software interface through which growing information and, as integration progresses, sensor data can be presented to users.
+## Try the app preview
 
-The application is therefore being developed with an architecture that can support the continued expansion of the Hydro Lodge system and its connected technologies.
+From the app repository:
 
-## Collaboration and Development
-Hydro Lodge is an ongoing research and development initiative, and we welcome interest from people interested in contributing to the development of the companion application.
-We are particularly interested in connecting with people working in or bringing expertise in areas such as:
-* Mobile application development
-* React Native and Expo
-* JavaScript and TypeScript development
-* API development and backend integration
-* Application architecture and user experience
-* Data visualization and sensor-data integration
-* Software testing and quality assurance
-* Human-computer interaction and accessible application design
+```sh
+cd HydrolodgeCompanionApp
+npm install
+npm run web
+```
 
-Contributions could include technical feedback, application improvements, interface development, API integration, testing, and new approaches to connecting software with the Hydro Lodge growing and sensor systems. Whether you are an experienced developer, software engineer, designer, or someone with a relevant interdisciplinary perspective, we invite you to explore the repository and get in touch through the project's GitHub discussions and issues. Contributions and collaborative development are welcome.
+This starts the Expo web development preview. It is not a production deployment, and screens that depend on connected services or sensor data may not show live integrated data.
 
-**To get involved email Marguerite Apotre at hi@yoursweetspot.life**
+## Repositories
+
+- [Hydro Lodge Companion App](https://github.com/ysslincofficial/Hydro-Lodge-App) — mobile application and local web preview.
+- [Hydro Lodge Sensor](https://github.com/ysslincofficial/Hydro-Lodge-Sensor) — EIT measurement and experimental reconstruction work.
+- [Hydro Lodge Server](https://github.com/ysslincofficial/Hydrolodge_Server) — supporting server code.
+- [Hydro Lodge WordPress](https://github.com/ysslincofficial/HydroLodge_WordPress) — website-related code.
+- [Hydro Lodge WordPress database files](https://github.com/ysslincofficial/Hydrolodge_WordPress_Database) — technical database files; inspect carefully before reuse or deployment and do not treat as a production database.
+- [Hydro Lodge coordination repository](https://github.com/ysslincofficial/Hydrolodge-General-Repo) — project-related coordination and supporting materials.
+
+## What support makes possible
+
+Sponsorship and other support help develop and test the products, pay people contributing to the work, grow a small team, and prepare useful resources for community use. For Hydro Lodge, that includes improving the companion app, continuing sensor experiments and validation, and developing education and community resources. Progress and experimental limitations should be communicated clearly.
+
+## License
+
+Original Hydro Lodge project materials are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). Third-party software, data, and materials remain subject to their own license terms.
