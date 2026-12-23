@@ -25,4 +25,4 @@ Sponsorship and other support help YSSL develop and test the products, pay peopl
 
 ## Project documentation and license
 
-For app setup and operation, see the [companion app README](README.md). Original Hydro Lodge project materials are governed by the single [Hydro Lodge project MIT License](LICENSE); third-party software, data, and materials remain subject to their own terms.
+For app setup and operation, see the [companion app README](README.md). The project declares the [Hydro Lodge project MIT License](LICENSE) for original materials YSSL Inc. owns or is authorized to license. Third-party software, data, and materials remain subject to their own terms.
