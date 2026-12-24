@@ -1,4 +1,4 @@
-# Hydro Lodge Companion App
+# Hydro Lodge App
 
 This repository contains the Hydro Lodge companion-app prototype, built with React Native, Expo, and Expo Router. It is one component of the broader project; see the [Hydro Lodge overview](https://github.com/ysslincofficial/Hydro-Lodge) for the mission and related components.
 
