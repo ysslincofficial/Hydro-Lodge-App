@@ -1,6 +1,6 @@
 # Hydro Lodge Companion App
 
-This repository contains the Hydro Lodge mobile application, built with React Native, Expo, and Expo Router. For the full project mission and related components, see [Project Overview](https://github.com/ysslincofficial/Hydro-Lodge).
+This repository contains the Hydro Lodge companion-app prototype, built with React Native, Expo, and Expo Router. It is one component of the broader project; see the [Hydro Lodge overview](https://github.com/ysslincofficial/Hydro-Lodge) for the mission and related components.
 
 ## Requirements
 
@@ -16,7 +16,7 @@ npm run web
 
 This starts the Expo web development preview. To start the Expo development server for a device or emulator, run `npm start`; the `npm run android` and `npm run ios` scripts launch the corresponding Expo targets where the required platform tools are installed.
 
-The app currently opens on the login screen. Some monitoring views use demonstration data, and service-dependent screens may require separately configured backend services. The sensor and companion app are separate project components and are not yet a single fully integrated deployed system.
+The app currently opens on the login screen and includes account, unit and plant-management, article, event, and educational screens. Some monitoring views use demonstration data; service-dependent screens require a separately configured backend. The app and experimental sensor are not an integrated deployed system.
 
 ## Available checks
 
@@ -30,7 +30,7 @@ Application routes and screens are under `HydrolodgeCompanionApp/src/app/`. Plan
 
 ## What support enables
 
-Support helps us build and test app features for managing growing units, tracking plants, and making growing education accessible. It also supports the work needed to connect the app with Hydro Lodge's backend and experimental monitoring efforts; some service-dependent features remain in development.
+Support helps us improve and test the app's account, unit, plant-tracking, and educational screens, and work toward reliable integration with the separate backend. Monitoring and service-dependent features still need validation beyond the local prototype.
 
 We share what is working, what remains experimental, and what we are working toward.
 
