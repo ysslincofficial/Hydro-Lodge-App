@@ -28,10 +28,13 @@ npm run lint
 
 Application routes and screens are under `HydrolodgeCompanionApp/src/app/`. Plant monitoring screens are under `src/app/screens/plant-monitoring/`; account, article, event, and educational screens are in sibling directories.
 
-## Support this work
+## What support enables
 
-Support the development of YSSL projects through [GitHub Sponsors](https://github.com/sponsors/ysslincofficial).
+Support helps us build and test app features for managing growing units, tracking plants, and making growing education accessible. It also supports the work needed to connect the app with Hydro Lodge's backend and experimental monitoring efforts; some service-dependent features remain in development.
 
+We share what is working, what remains experimental, and what we are working toward.
+
+**[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support our company-level work. For partnership inquiries or other support arrangements, contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
 ## License
 
 Original Hydro Lodge project materials are governed by the single [Hydro Lodge project MIT License](LICENSE). The license applies to materials YSSL Inc. owns or is authorized to license; third-party software and materials remain subject to their own terms.
