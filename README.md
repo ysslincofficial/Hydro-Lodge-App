@@ -1,12 +1,21 @@
 # Hydro Lodge App
 
-This repository contains the Hydro Lodge companion-app prototype, built with React Native, Expo, and Expo Router. It is one component of the broader project; see the [Hydro Lodge overview](https://github.com/ysslincofficial/Hydro-Lodge) for the mission and related components.
+## Overview
+The Hydro Lodge App is the software application being developed as part of the Hydro Lodge growing system. Built with React Native, Expo and Expo Router, it provides the application layer for the wider project.
 
-## Requirements
+## Purpose
+The App is intended to let users manage growing units and plants, monitor growing information, and access Hydro Lodge articles, events and educational resources.
 
-Use a current Node.js version compatible with Expo SDK 54. The app dependencies and scripts are defined in `HydrolodgeCompanionApp/package.json`; the npm lockfile is in that directory.
+## Relationship to Other Projects
+The App is part of the Physical pillar of [YSSL Inc.](https://github.com/ysslincofficial/YSSL-Inc-Official) and one component of [Hydro Lodge](https://github.com/ysslincofficial/Hydro-Lodge). Its intended role is to connect the growing unit with the separate server, sensor technology and supporting resources.
 
-## Install and run
+## Repository Contents
+The repository contains the React Native application, including its routes, screens, reusable components, assets and development configuration. The application source and its package files are in `HydrolodgeCompanionApp/`.
+
+## Setup and Running
+**Requirements:** Node.js 24 (specified in the repository's `.nvmrc`) and npm.
+
+From the repository directory, run:
 
 ```sh
 cd HydrolodgeCompanionApp
@@ -14,27 +23,20 @@ npm ci
 npm run web
 ```
 
-This starts the Expo web development preview. To start the Expo development server for a device or emulator, run `npm start`; the `npm run android` and `npm run ios` scripts launch the corresponding Expo targets where the required platform tools are installed.
+This starts the Expo web development preview. For the Expo development server, run `npm start`; use `npm run android` or `npm run ios` to launch the corresponding target when its platform tools are installed. Run `npm run lint` for the available code check.
 
-The app currently opens on the login screen and includes account, unit and plant-management, article, event, and educational screens. Some monitoring views use demonstration data; service-dependent screens require a separately configured backend. The app and experimental sensor are not an integrated deployed system.
+The web preview can be started separately, but features that make API requests require the Hydro Lodge Server to be running and reachable on port 3000.
 
-## Available checks
+## Development Status
+The App is an active prototype with account, growing-unit, plant-management, monitoring, article, event and educational screens. Some monitoring views use demonstration data, and service-dependent features require backend configuration and further validation. The App is not yet integrated with live physical sensor measurements.
 
-```sh
-npm run lint
-```
+## Development Direction
+Development is focused on improving the App and connecting it with the separate backend and experimental sensor code and measurement data. The longer-term direction is an integrated system linking the growing unit, sensor technology, server and App.
 
-## Source layout
+## Licensing
+Original Hydro Lodge materials owned by or authorized for licensing by YSSL Inc. are governed by the [Hydro Lodge project MIT License](LICENSE). Third-party software and materials remain subject to their own terms.
 
-Application routes and screens are under `HydrolodgeCompanionApp/src/app/`. Plant monitoring screens are under `src/app/screens/plant-monitoring/`; account, article, event, and educational screens are in sibling directories.
+## Support
+Support helps advance application development, testing, backend connection and future sensor integration.
 
-## What support enables
-
-Support helps us improve and test the app's account, unit, plant-tracking, and educational screens, and work toward reliable integration with the separate backend. Monitoring and service-dependent features still need validation beyond the local prototype.
-
-We share what is working, what remains experimental, and what we are working toward.
-
-**[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support our company-level work. For partnership inquiries or other support arrangements, contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
-## License
-
-Original Hydro Lodge project materials are governed by the single [Hydro Lodge project MIT License](LICENSE). The license applies to materials YSSL Inc. owns or is authorized to license; third-party software and materials remain subject to their own terms.
+**[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support company-level work, or contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life) for partnership inquiries and other support arrangements.
